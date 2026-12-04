@@ -6,28 +6,23 @@
 
 Zandanbal Arslankhuyag. CTO and co-founder of [Helix Assets](https://helixassets.io). I build on-chain finance on weekdays and rockets on weekends.
 
+Both come from the same idea: trust should be something you can check, not something you are asked for.
+
 **Helix Assets**
 
-Liquid staking for institutions: a token on one chain, issued against stake that never leaves its home chain.
+Trust infrastructure for institutional capital. Liquid staking across chains, where the stake stays on its home network and anyone can verify what backs the token. The contracts are open source at [HelixLabsDev](https://github.com/HelixLabsDev/helix-mongolian-summer-mainnet).
 
-- **hstXDC on Stellar.** A token on Stellar issued against XDC that stays staked on the XDC Network. The pilot ran on mainnet in November 2026: 100 hstXDC issued against 25,000 XDC staked, then redeemed.
-- **Open source.** Contracts and tests under Apache-2.0: [helix-mongolian-summer-mainnet](https://github.com/HelixLabsDev/helix-mongolian-summer-mainnet). Soroban (Rust) on Stellar, a Safe transaction guard (Solidity) on XDC.
-- **Limits, stated.** Not audited yet, and the launch contracts are not deployed. The repository says what it does not do in `KNOWN-LIMITS.md` and `THREAT-MODEL.md`.
-- **Next.** The audit, then launch. Canton Network in development.
+**Apogee Space Program**
 
-Docs: [docs.helixlabs.org](https://docs.helixlabs.org)
-
-**Rockets**
-
-The Helix rocket, a high-power rocket designed and built in Ulaanbaatar with Apogee Space Program, flew its Level 1 certification flight on 31 October 2026 and reached 714 m. Head of Intelligent Flight Systems at the Mongolian Amateur Rocketry Association.
+Rockets designed and built in Ulaanbaatar, to open aerospace to the next generation of Mongolian engineers. Our first high-power rocket, Helix, flew on 31 October 2026.
 
 <p align="center">
   <img src="assets/helix-l1-flight.svg" alt="Helix rocket Level 1 flight, 31 October 2026: the altitude recorded on board, apogee 714 m at 11.7 s, touchdown at 85 s." width="100%">
 </p>
 
-**Also sketching**
+**Next**
 
-ARTA, a robot arm work station concept: one arm, a rack of tool heads and a turntable, to carve, drill and measure.
+ARTA, a robot arm work station, in concept.
 
 **Find me**
 
