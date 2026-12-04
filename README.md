@@ -1,12 +1,16 @@
 <p align="center">
-  <img src="assets/zan-helix-assets.svg" alt="Zandanbal Arslankhuyag, CTO and co-founder of Helix Assets. Tokenizing the Moon. For all mankind." width="100%">
+  <img src="assets/zan-banner.svg" alt="Zandanbal Arslankhuyag. On-chain finance, rockets and robots. Helix Assets and Apogee Space Program." width="100%">
 </p>
 
-### Hi, I'm Zan
+### This is Zan
 
-Zandanbal Arslankhuyag. CTO and co-founder of [Helix Assets](https://helixassets.io). I build on-chain finance on weekdays and rockets on weekends.
+CTO and co-founder of [Helix Assets](https://helixlabs.org)
 
-Both come from the same idea: trust should be something you can check, not something you are asked for.
+Dedicating myself to understand our world through the existing staked economy, by doing so finding angles to contribute through Helix Assets.
+
+Developed late-on hobbies:
+- Amateur Rocketry and flight systems for reusable systems
+- Robotic manipulator for sculpture and architectural renascence  
 
 **Helix Assets**
 
