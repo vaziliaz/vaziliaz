@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/zan-banner.svg" alt="Zandanbal Arslankhuyag. On-chain finance, rockets and robots. Helix Assets and Apogee Space Program." width="100%">
+  <img src="assets/zan-helix-assets.svg" alt="Zandanbal Arslankhuyag, CTO and co-founder of Helix Assets. Tokenizing the Moon. For all mankind." width="100%">
 </p>
 
 ### Hi, I'm Zan
