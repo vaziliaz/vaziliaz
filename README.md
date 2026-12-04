@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Zandanbal Arslankhuyag. Rockets, robots and on-chain finance. Helix Assets and Apogee Space Program." width="100%">
+  <img src="assets/zan-banner.svg" alt="Zandanbal Arslankhuyag. Rockets, robots and on-chain finance. Helix Assets and Apogee Space Program." width="100%">
 </p>
 
 ### Hi, I'm Zan
@@ -16,7 +16,7 @@ Native multi-chain liquid staking connecting institutional DeFi across L1s, anch
 - Head of Intelligent Flight Systems at the Mongolian Amateur Rocketry Association.
 
 <p align="center">
-  <img src="assets/helix-flight.svg" alt="Helix Level 1 flight, 31 October 2026: the altitude recorded on board, apogee 714 m at 11.7 s, touchdown at 85 s." width="100%">
+  <img src="assets/helix-l1-flight.svg" alt="Helix Level 1 flight, 31 October 2026: the altitude recorded on board, apogee 714 m at 11.7 s, touchdown at 85 s." width="100%">
 </p>
 
 **ARTA**
@@ -24,7 +24,7 @@ Native multi-chain liquid staking connecting institutional DeFi across L1s, anch
 ARTA is a robot arm work station, in concept. One arm, a rack of tool heads and a turntable, to carve, drill and measure.
 
 <p align="center">
-  <img src="assets/arm-station.svg" alt="ARTA, a robot arm work station concept: one arm takes a tool head from a rack, carves a block on a turntable, changes head and measures it." width="100%">
+  <img src="assets/arta-station.svg" alt="ARTA, a robot arm work station concept: one arm takes a tool head from a rack, carves a block on a turntable, changes head and measures it." width="100%">
 </p>
 
 **Find me**
