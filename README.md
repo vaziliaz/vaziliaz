@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/zan-banner.svg" alt="Zandanbal Arslankhuyag. Rockets, robots and on-chain finance. Helix Assets and Apogee Space Program." width="100%">
+  <img src="assets/zan-banner.svg" alt="Zandanbal Arslankhuyag. On-chain finance, rockets and robots. Helix Assets and Apogee Space Program." width="100%">
 </p>
 
 ### Hi, I'm Zan
@@ -8,24 +8,26 @@ Zandanbal Arslankhuyag. CTO and co-founder of [Helix Assets](https://helixassets
 
 **Helix Assets**
 
-Native multi-chain liquid staking connecting institutional DeFi across L1s, anchored on Canton Network.
+Liquid staking for institutions: a token on one chain, issued against stake that never leaves its home chain.
 
-**Apogee Space Program**
+- **hstXDC on Stellar.** A token on Stellar issued against XDC that stays staked on the XDC Network. The pilot ran on mainnet in November 2026: 100 hstXDC issued against 25,000 XDC staked, then redeemed.
+- **Open source.** Contracts and tests under Apache-2.0: [helix-mongolian-summer-mainnet](https://github.com/HelixLabsDev/helix-mongolian-summer-mainnet). Soroban (Rust) on Stellar, a Safe transaction guard (Solidity) on XDC.
+- **Limits, stated.** Not audited yet, and the launch contracts are not deployed. The repository says what it does not do in `KNOWN-LIMITS.md` and `THREAT-MODEL.md`.
+- **Next.** The audit, then launch. Canton Network in development.
 
-- Helix, a high-power rocket designed and built in Ulaanbaatar. It flew its Level 1 certification flight on 31 October 2026 and reached 714 m.
-- Head of Intelligent Flight Systems at the Mongolian Amateur Rocketry Association.
+Docs: [docs.helixlabs.org](https://docs.helixlabs.org)
 
-<p align="center">
-  <img src="assets/helix-l1-flight.svg" alt="Helix Level 1 flight, 31 October 2026: the altitude recorded on board, apogee 714 m at 11.7 s, touchdown at 85 s." width="100%">
-</p>
+**Rockets**
 
-**ARTA**
-
-ARTA is a robot arm work station, in concept. One arm, a rack of tool heads and a turntable, to carve, drill and measure.
+The Helix rocket, a high-power rocket designed and built in Ulaanbaatar with Apogee Space Program, flew its Level 1 certification flight on 31 October 2026 and reached 714 m. Head of Intelligent Flight Systems at the Mongolian Amateur Rocketry Association.
 
 <p align="center">
-  <img src="assets/arta-station.svg" alt="ARTA, a robot arm work station concept: one arm takes a tool head from a rack, carves a block on a turntable, changes head and measures it." width="100%">
+  <img src="assets/helix-l1-flight.svg" alt="Helix rocket Level 1 flight, 31 October 2026: the altitude recorded on board, apogee 714 m at 11.7 s, touchdown at 85 s." width="100%">
 </p>
+
+**Also sketching**
+
+ARTA, a robot arm work station concept: one arm, a rack of tool heads and a turntable, to carve, drill and measure.
 
 **Find me**
 
